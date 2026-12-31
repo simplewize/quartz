@@ -4,7 +4,7 @@ configuration:
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
-  analytics:null
+  analytics: null
     provider: plausible
   locale: en-US
   baseUrl: simplewize.github.io/quartz
